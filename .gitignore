@@ -1,0 +1,7 @@
+*
+!/.gitignore
+!/.nojekyll
+!/index.html
+.env
+.env.*
+*.pem
